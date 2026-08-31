@@ -8,11 +8,11 @@ namespace SistemaEstoque.Consumers
     public class EstoqueMinimoMonitorService : BackgroundService
     {
         private readonly IServiceProvider _serviceProvider;
-        private readonly EventPublisher _eventPublisher;
+        private readonly IEventPublisher _eventPublisher;
 
         public EstoqueMinimoMonitorService(
             IServiceProvider serviceProvider,
-            EventPublisher eventPublisher)
+            IEventPublisher eventPublisher)
         {
             _serviceProvider = serviceProvider;
             _eventPublisher = eventPublisher;

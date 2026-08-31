@@ -9,12 +9,12 @@ namespace SistemaEstoque.Services
     {
         private readonly IProdutoRepository _produtoRepository;
         private readonly IMovimentacaoRepository _movimentacaoRepository;
-        private readonly EventPublisher _eventPublisher;
+        private readonly IEventPublisher _eventPublisher;
 
         public EstoqueService(
             IProdutoRepository produtoRepository,
             IMovimentacaoRepository movimentacaoRepository,
-            EventPublisher eventPublisher)
+            IEventPublisher eventPublisher)
         {
             _produtoRepository = produtoRepository;
             _movimentacaoRepository = movimentacaoRepository;
